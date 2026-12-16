@@ -6,13 +6,12 @@ import { v4 as uuidv4 } from 'uuid';
 import {
   ShoppingCart, Package, BarChart3, Bot, Settings, LayoutDashboard,
   Plus, Minus, Trash2, Search, CreditCard, Wallet, Smartphone,
-  TrendingUp, TrendingDown, DollarSign, Users, AlertTriangle,
-  CheckCircle, X, Download, Calendar, Filter, ChevronDown,
-  Receipt, Star, Zap, Info, ArrowRight, RefreshCw, Edit, Save
+  TrendingUp, DollarSign, Users, AlertTriangle,
+  CheckCircle, X, Receipt, Zap, ArrowRight, Edit, Save
 } from 'lucide-react';
 import {
   BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer,
-  PieChart, Pie, Cell, LineChart, Line, Legend
+  PieChart, Pie, Cell, LineChart, Line
 } from 'recharts';
 
 function App() {
