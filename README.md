@@ -1,0 +1,2 @@
+# suki
+Sapaan Singkat
